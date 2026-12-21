@@ -1,6 +1,6 @@
 
 body {
-  background-image: url("../images/wood-2.jpg");
+  background-image: url("wood-2.jpg");
   background-repeat: no-repeat;
   background-size: cover;
   margin-left: 40px;
@@ -12,7 +12,7 @@ body {
 }
 
 .epost1 {
-  background-color: #dedede;
+  background-color: #F0EEE9;
   color: #000000;
   border: 1px solid black;
   padding-left: 40px;
@@ -36,7 +36,7 @@ a:hover, a:active {
 
 
 .epost2 {
-  background-color: #dedede;
+  background-color: #F0EEE9;
   color: #000000;
   padding-top: 40px;
   padding-left: 80px;
