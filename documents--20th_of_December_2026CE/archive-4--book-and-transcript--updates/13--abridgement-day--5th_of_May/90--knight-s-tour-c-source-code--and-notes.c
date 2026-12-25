@@ -10,7 +10,7 @@ previously@email_id_dot_com
 
 /*
  *  Research notes about { 
- *    planar-k-means-problem, planar-graphisomophism;
+ *    planar-k-means-problem, planar-graph-isomorphism;
  *    and generator-function; 
  *    were written before the end of 2002 CE;
  *    and got published, around 2010, 2022 CE  . . . 
